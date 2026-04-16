@@ -1,0 +1,5 @@
+{
+    "send_interval_minutes": 1,
+    "target_guild_ids": ["1454410666164092981"],
+    "channel_ids": ["1494349182742302903"]
+}
